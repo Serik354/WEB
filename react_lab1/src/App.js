@@ -7,6 +7,7 @@ class App extends React.Component {
     return (
       <div>
         <Header />
+        <Hero />
       </div>
     );
   }
@@ -40,6 +41,35 @@ class Header extends React.Component {
   }
 }
 
+class Hero extends React.Component {
+  render() {
+    return (
+      <section className="hero">
+        <div className="hero__content">
+          <img src="./images/Product Image.svg" alt="Air Jordan 1" className="hero__image"/>
+          <div className="hero__text">
+            <h1 className="hero__title">
+              AIR JORDAN 1<br/>RETRO HIGH OG
+            </h1>
+            <div className="hero__details">
+              <span className="hero__price">$275</span>
+              <div className="hero__size">
+                <span>Size</span>
+                <span className="hero__size-value">41</span>
+                <img src="./images/Arrow_up.svg" alt="Size selector"/>
+              </div>
+              <img src="./images/cart.svg" alt="Add to cart" className="hero__cart"/>
+            </div>
+            <button className="hero__button">
+              More Details
+              <img src="./images/45deg_arrow.svg" alt="Arrow"/>
+            </button>
+          </div>
+        </div>
+      </section>
+    );
+  }
+}
 
 
 export default App;
