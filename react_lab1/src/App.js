@@ -36,13 +36,13 @@ class Header extends React.Component {
               <li><a href="#" className="header__menu-item">KIDS</a></li>
             </ul>
           </nav>
-        </div>
-        <img src="./images/Logo.svg" alt="Store logo" className="header__logo"/>
-        <div className="header__actions">
-          <img src="./images/search.svg" alt="Search" className="header__icon"/>
-          <img src="./images/profile.svg" alt="Profile" className="header__icon"/>
-          <img src="./images/cart.svg" alt="Cart" className="header__icon"/>
-        </div>
+          <img src="./images/Logo.svg" alt="Store logo" className="header__logo"/>
+            <div className="header__actions">
+              <img src="./images/search.svg" alt="Search" className="header__icon"/>
+              <img src="./images/profile.svg" alt="Profile" className="header__icon"/>
+              <img src="./images/cart.svg" alt="Cart" className="header__icon"/>
+          </div>
+        </div>        
     </header>
     );
   }

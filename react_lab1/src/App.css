@@ -46,10 +46,11 @@ button {
 .div_fex_image_nav{
   display:flex;
   justify-content: space-between;
-  gap: 44px;
+  gap: 10vw;
 }
 
 .header__menu-list {
+  margin-left: -18vw;
   display: flex;
   gap: 2rem;
   list-style: none;
@@ -67,7 +68,7 @@ button {
 
 .header__actions {
   display: flex;
-  gap: 1.5rem;
+  gap: 0vw;
 }
 
 .hero__content {
@@ -387,7 +388,7 @@ body{
   }
 
   .header__actions{
-    gap:5px;
+    gap:0px;
   }
 }
 
@@ -398,9 +399,7 @@ body{
     margin-left:10vw;
   }
 
-  .header__actions{
-    gap:2px;
-  }
+ 
 
   .header__icon{
     max-width: 30;
@@ -450,7 +449,9 @@ body{
   .footer__bottom span{
     font-size:10px;
   }
-
+  .div_fex_image_nav{
+    gap: 2vw;
+  }
 }
 
 
@@ -502,3 +503,6 @@ body{
     margin-left:-2.5rem;
   }
 }
+
+
+
